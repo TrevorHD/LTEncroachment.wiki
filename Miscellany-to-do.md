@@ -1,6 +1,7 @@
-April 18, 2021
+April 18-19, 2021 (Trevor and Tom meeting)
 * Trevor wrote that volume is elliptical but that is not what we did in the code. Should we update the code?
 * survival of transplants -- add separate analysis in appendix
 * include surviving transplants in the growth function
 * add AIC table for model selection
 * update vital rate figures (e.g., growth should show mean and SD effects)
+* add switch to get a local IPM (e.g., for lambda vs density)
