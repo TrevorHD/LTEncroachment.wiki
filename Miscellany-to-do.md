@@ -4,4 +4,4 @@ April 18-19, 2021 (Trevor and Tom meeting)
 * include surviving transplants in the growth function
 * add AIC table for model selection
 * update vital rate figures (e.g., growth should show mean and SD effects)
-* add switch to get a local IPM (e.g., for lambda vs density)
+* add switch to get a local IPM (e.g., for lambda vs density) -- Trevor will aim for Thursday
