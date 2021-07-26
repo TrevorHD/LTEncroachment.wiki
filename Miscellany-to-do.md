@@ -5,3 +5,8 @@ April 18-19, 2021 (Trevor and Tom meeting)
 * add AIC table for model selection
 * update vital rate figures (e.g., growth should show mean and SD effects)
 * add switch to get a local IPM (e.g., for lambda vs density) -- Trevor will aim for Thursday
+
+July 26, 2021: many of the above updates are done. the following (some old, some new) still need doing
+* AIC model selection table
+* transplant survival analysis in appendix 
+* SGT growth function
