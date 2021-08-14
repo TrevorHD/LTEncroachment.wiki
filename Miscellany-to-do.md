@@ -10,3 +10,6 @@ July 26, 2021: many of the above updates are done. the following (some old, some
 * AIC model selection table
 * transplant survival analysis in appendix 
 * SGT growth function
+
+August 14: SGT growth is done but figures need to be re-made (vital rates through wave speed)
+* model selection and transplant analysis still needed
