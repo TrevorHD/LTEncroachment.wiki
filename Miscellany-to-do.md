@@ -1,3 +1,8 @@
+Feb 16, 2021 meeting
+* Trevor will check and run lambda-density bootstrap (local IPM) with SGT growth
+* Trevor will check and run SIPM with SGT growth, make final figure of wavespeed density distribution
+* Tom will finish writing methods, edit results, and edit discussion
+
 April 18-19, 2021 (Trevor and Tom meeting)
 * Trevor wrote that volume is elliptical but that is not what we did in the code. Should we update the code?
 * survival of transplants -- add separate analysis in appendix
