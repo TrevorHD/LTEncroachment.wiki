@@ -3,6 +3,7 @@ Feb 16, 2021 meeting
 * Trevor will check and run SIPM with SGT growth, make final figure of wavespeed density distribution
 * Tom will check that code is written to update model selection with different data subsets
 * Tom will finish writing methods, edit results, and edit discussion
+* Tom will think about designing a perturbation analysis
 * We will meet again on Mar 2 to discuss progress
 
 April 18-19, 2021 (Trevor and Tom meeting)
