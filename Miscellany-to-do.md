@@ -1,7 +1,7 @@
 March 2, 2022
 * bootstrapping is not working because maxLik is getting stuck on some parameters sets or initial conditions. Tom will hard-code initial parameter values and check that this runs over bootstrap subsets.
 * Tom will keep editing ms and push changes
-* Trevor will tell Tom which lines of code to run to test bootstrap
+* To bootstrap code, first run lines 1-88 in RunAll; this will run demography on full model. Set `boot.noDisp` to True to test local model only; change `boot.num` to set the number of iterations. For each bootstrapping session, then run lines 94-159.
 
 Feb 16, 2022 meeting
 * Trevor will check and run lambda-density bootstrap (local IPM) with SGT growth
